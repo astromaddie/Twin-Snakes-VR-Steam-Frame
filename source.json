@@ -1,0 +1,7 @@
+{
+  "upstream": "https://github.com/gminustwo/mgs-snakes.git",
+  "base": "dd5f90fa7eb2737af48cdfa5a57bc6150304b9b6",
+  "port": "b6865cbcabb1ea89b099a69cbfe29f159b052ccd",
+  "patch_sha256": "4969040e309646b7a0ad3505a3751d798d892121628050a7d29f411ef8b2e021",
+  "version": "0.1.0"
+}

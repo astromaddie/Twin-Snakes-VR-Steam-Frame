@@ -1,0 +1,14 @@
+/program/
+/runtime/
+/__pycache__/
+/files.sha256
+/source/
+*.iso
+*.gcm
+*.zip
+*.bin
+*.xbe
+*.bfs
+*.chd
+*.rvz
+*.assets

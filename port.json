@@ -1,0 +1,36 @@
+{
+  "id": "twin",
+  "folder": "TwinSnakesVR",
+  "title": "Metal Gear Solid: The Twin Snakes VR",
+  "inputs": {
+    "disc1": "the first disc image",
+    "disc2": "the second disc image"
+  },
+  "tool": null,
+  "extensions": [
+    ".iso",
+    ".gcm",
+    ".rvz",
+    ".wia",
+    ".gcz"
+  ],
+  "local_build": true,
+  "executables": [
+    "usr/bin/mgs_snakes"
+  ],
+  "files": [
+    "usr/bin/mgs_snakes",
+    "usr/lib/libbrotlicommon.so.1",
+    "usr/lib/libbrotlidec.so.1",
+    "usr/lib/libbz2.so.1.0",
+    "usr/lib/libfreetype.so.6",
+    "usr/lib/libjsoncpp.so.25",
+    "usr/lib/libopenxr_loader.so.1",
+    "usr/lib/libpng16.so.16",
+    "usr/share/mgs-snakes/LICENSE",
+    "usr/share/mgs-snakes/THIRD_PARTY_NOTICES.txt",
+    "usr/share/mgs-snakes/font-LICENSE",
+    "usr/share/mgs-snakes/font.ttf"
+  ],
+  "state_dirs": []
+}
